@@ -1,0 +1,53 @@
+body {
+    background-color: #f4e6e6;
+    color: #5c3a21;
+}
+.profile-card {
+    background: #ffeaea;
+    padding: 25px;
+    max-width: 400px;
+    margin: 50px auto;
+    box-shadow: 0 0 10px rgba(156, 102, 102, 0.4);
+    border-radius: 15px;
+}
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #ffb6b6 !important;
+    animation: float 2s ease-in-out infinite alternate;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 2px solid #d4a5a5;
+    background: #fff0f0;
+    color: #5c3a21;
+}
+button {
+    background-color: #ffb6b6;
+    color: #5c3a21;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ff9999; 
+}
+    @Keyframes float {
+        0% { transform: translatey(0px);}
+        100% { transform: translatey(-10px); }
+    }
+    details {
+    margin-top: 20px;
+    text-align: left;
+}
+
+summary {
+    cursor: pointer;      
+    color: #008080;        
+    font-weight: bold;      
+    font-size: 18px; 
+}
